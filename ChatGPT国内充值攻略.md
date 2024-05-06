@@ -1,4 +1,6 @@
-2024年5月17亲测可行，chatgpt 国内充值攻略
+chatgpt 国内充值攻略
+
+截止2024年5月，持续一年充值续费，亲测可行！
 
 [虚拟信用卡-界面主图](https://lh6.googleusercontent.com/xkaud3CPd8p-YnEsSoNkt1l7t9Ky-Z6XSC6lXWn0f8V8vilacVq9Nos3oHlznu2zdiP7PaDjVB7CeKuCQ6xAgomM1MEXDgynEGMReE1fmQdxFACYobxCvfe_lMGweyBemA=w1280)
 
