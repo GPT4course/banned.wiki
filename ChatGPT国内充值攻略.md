@@ -1,6 +1,6 @@
 2024年5月17亲测可行，chatgpt 国内充值攻略
 
-[虚拟信用卡](https://lh6.googleusercontent.com/xkaud3CPd8p-YnEsSoNkt1l7t9Ky-Z6XSC6lXWn0f8V8vilacVq9Nos3oHlznu2zdiP7PaDjVB7CeKuCQ6xAgomM1MEXDgynEGMReE1fmQdxFACYobxCvfe_lMGweyBemA=w1280)
+[虚拟信用卡-界面主图](https://lh6.googleusercontent.com/xkaud3CPd8p-YnEsSoNkt1l7t9Ky-Z6XSC6lXWn0f8V8vilacVq9Nos3oHlznu2zdiP7PaDjVB7CeKuCQ6xAgomM1MEXDgynEGMReE1fmQdxFACYobxCvfe_lMGweyBemA=w1280)
 
 本文介绍chatgpt国内充值教程，五步完成ChatGPT PLUS订阅购买。
 关于 ChatGPT Plus 体验：
