@@ -2,7 +2,7 @@ chatgpt 国内充值攻略
 
 截止2024年5月，持续一年充值续费，亲测可行！
 
-[虚拟信用卡-界面主图](https://lh6.googleusercontent.com/xkaud3CPd8p-YnEsSoNkt1l7t9Ky-Z6XSC6lXWn0f8V8vilacVq9Nos3oHlznu2zdiP7PaDjVB7CeKuCQ6xAgomM1MEXDgynEGMReE1fmQdxFACYobxCvfe_lMGweyBemA=w1280)
+![image](https://github.com/GPT4course/banned/assets/168304379/e2bb7f4e-58ba-4e53-ae6e-421e966d4ab6)
 
 本文介绍chatgpt国内充值教程，五步完成ChatGPT PLUS订阅购买。
 
