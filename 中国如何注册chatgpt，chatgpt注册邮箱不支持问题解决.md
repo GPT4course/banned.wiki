@@ -1,3 +1,5 @@
+[chatgpt国内充值攻略](https://github.com/GPT4course/banned/wiki/ChatGPT%E5%9B%BD%E5%86%85%E5%85%85%E5%80%BC%E6%94%BB%E7%95%A5)
+
 之前2022年的年底，openai的chatgpt3.5刚发布时，注册是很难的，就像Telegram账号一样，需要一个手机号，才能注册！
 
 而且对注册环境要求很高，注册时，经常会遇到各类报错。
@@ -11,8 +13,6 @@
 ![image](https://github.com/GPT4course/banned/assets/168304379/21144fb5-cef7-4da7-83fc-3a156c7ed67d)
 
 这是因为你的邮箱，不被openai允许注册gpt账号。这时候，就需要使用一个[美区邮箱账号](https://appidsign.com/buy/10)来注册chatgpt账号
-
-[chatgpt国内充值攻略](https://github.com/GPT4course/banned/wiki/ChatGPT%E5%9B%BD%E5%86%85%E5%85%85%E5%80%BC%E6%94%BB%E7%95%A5)
 
 
 ## ChatGPT账号，注册成功关键点：
