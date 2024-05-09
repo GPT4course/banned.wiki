@@ -65,4 +65,5 @@ https://chat.openai.com/auth/login
 
 看到这个界面就算成功了，选第二个，然后继续
 
-现在咱们可以去Login登陆了https://chat.openai.com/auth/login看到这个界面，在下方就可以开始输入你的各种问题和要求了。
+现在咱们可以去Login登陆了：https://chat.openai.com/auth/login
+看到这个界面，在下方就可以开始输入你的各种问题和要求了。
