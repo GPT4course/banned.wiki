@@ -27,7 +27,7 @@ GPT4.0 PLUS获取方法
 
 1、chatGPT注册教程：
 
-https://sites.google.com/view/chatgpt-buy/gpt-zhucejiaocheng
+https://github.com/GPT4course/banned/wiki/%E4%B8%AD%E5%9B%BD%E5%A6%82%E4%BD%95%E6%B3%A8%E5%86%8Cchatgpt%EF%BC%8Cchatgpt%E6%B3%A8%E5%86%8C%E9%82%AE%E7%AE%B1%E4%B8%8D%E6%94%AF%E6%8C%81%E9%97%AE%E9%A2%98%E8%A7%A3%E5%86%B3
 
 2、申请电子信用卡（用途很多)，用比较知名的[Dupay](https://bit.ly/depaycard)演示
 
@@ -63,7 +63,7 @@ Dupay的MasterCard信用卡：[https://drive.google.com/file/d/1Z_R36MonH1Xi4dtr
 
 欧易官网：[https://www.okx.com](https://www.okx.com/join/12849173)欧易邀请码(永久25％手续费减免)：41657314
 
-币安和欧易的区别、哪个好：https://sites.google.com/view/chatgpt-buy/Okx-Binance
+币安和欧易的区别、哪个好：https://github.com/GPT4course/banned/wiki/%E6%AC%A7%E6%84%8F%E5%92%8C%E5%B8%81%E5%AE%89%E5%93%AA%E4%B8%AA%E5%A5%BD%EF%BC%8C%E4%BA%A4%E6%98%93%E6%89%80%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B%E2%80%90%E4%BC%98%E6%83%A0%E7%A0%81
 
 5、购买 ChatGPT Plus
 
