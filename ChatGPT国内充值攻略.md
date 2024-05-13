@@ -45,7 +45,7 @@ Dupay设置中文界面：https://drive.google.com/file/d/1gqUDRLC4kZdZUep8kVLnn
 
 根据自己的消费场景，选择办卡类型，推荐美区MasterCard预付卡/借记卡，长期持有，Google play、[苹果商店](https://appidsign.com/buy/1)、 推特、电报、奈飞、油管、Tiktok等，都可充值！
 
-Dupay的MasterCard信用卡(美IP不可访问)：[https://drive.google.com/file/d/1Z_R36MonH1Xi4dtrlXbHGsc5hiFyBEH9](https://drive.google.com/file/d/1Z_R36MonH1Xi4dtrlXbHGsc5hiFyBEH9/view?usp=drive_link)
+Dupay的MasterCard信用卡(部分美IP不可访问)：[https://drive.google.com/file/d/1Z_R36MonH1Xi4dtrlXbHGsc5hiFyBEH9](https://drive.google.com/file/d/1Z_R36MonH1Xi4dtrlXbHGsc5hiFyBEH9/view?usp=drive_link)
 
 找到 Depay 的 底栏的 wallet（钱包）-USDT-Deposit（充币）, 获取自己钱包 USDT的 trc20 地址.在 [OKX](https://www.okx.com/join/12849173) 购买 25 个 USDT, 提现到这个地址(标准卡提现手续费 为2$, USDT 转 USD 手续费 1$，即最低需要23$)。
 
@@ -59,9 +59,9 @@ Dupay的MasterCard信用卡(美IP不可访问)：[https://drive.google.com/file/
 
 目前最主流的加密货币交易所是[Binance(币安)](https://www.binance.com/zh-CN/join?ref=366209853)和[Okx(欧易)](https://www.okx.com/join/12849173)（2选1，或者我全都要！）
 
-币安官网：[https://www.binance.com](https://www.binance.com/zh-CN/join?ref=366209853)币安邀请码(永久20％手续费减免)：RGHDMB5S
+币安官网(部分美IP不可访问)：[https://www.binance.com](https://www.binance.com/zh-CN/join?ref=366209853)币安邀请码(永久20％手续费减免)：RGHDMB5S
 
-欧易官网：[https://www.okx.com](https://www.okx.com/join/12849173)欧易邀请码(永久25％手续费减免)：41657314
+欧易官网(部分美IP不可访问)：[https://www.okx.com](https://www.okx.com/join/12849173)欧易邀请码(永久25％手续费减免)：41657314
 
 币安和欧易的区别、哪个好：https://github.com/GPT4course/banned/wiki/%E6%AC%A7%E6%84%8F%E5%92%8C%E5%B8%81%E5%AE%89%E5%93%AA%E4%B8%AA%E5%A5%BD%EF%BC%8C%E4%BA%A4%E6%98%93%E6%89%80%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B%E2%80%90%E4%BC%98%E6%83%A0%E7%A0%81
 
