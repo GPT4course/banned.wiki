@@ -45,7 +45,7 @@ Dupay设置中文界面：https://drive.google.com/file/d/1gqUDRLC4kZdZUep8kVLnn
 
 根据自己的消费场景，选择办卡类型，推荐美区MasterCard预付卡/借记卡，长期持有，Google play、[苹果商店](https://appidsign.com/buy/1)、 推特、电报、奈飞、油管、Tiktok等，都可充值！
 
-Dupay的MasterCard信用卡：[https://drive.google.com/file/d/1Z_R36MonH1Xi4dtrlXbHGsc5hiFyBEH9](https://drive.google.com/file/d/1Z_R36MonH1Xi4dtrlXbHGsc5hiFyBEH9/view?usp=drive_link)
+Dupay的MasterCard信用卡(美IP不可访问)：[https://drive.google.com/file/d/1Z_R36MonH1Xi4dtrlXbHGsc5hiFyBEH9](https://drive.google.com/file/d/1Z_R36MonH1Xi4dtrlXbHGsc5hiFyBEH9/view?usp=drive_link)
 
 找到 Depay 的 底栏的 wallet（钱包）-USDT-Deposit（充币）, 获取自己钱包 USDT的 trc20 地址.在 [OKX](https://www.okx.com/join/12849173) 购买 25 个 USDT, 提现到这个地址(标准卡提现手续费 为2$, USDT 转 USD 手续费 1$，即最低需要23$)。
 
