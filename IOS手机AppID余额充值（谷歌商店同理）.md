@@ -11,7 +11,7 @@ ChatGPT大约在2023年6月的时候，在appstore上架了iOS客户端，需要
 
 升级流程使用ChatGPT iOS开通订阅ChatGPT Plus步骤：
 
-1、获得一个[美区AppleID](https://appidsign.com/buy/1)；2、使用[美区电子信用卡](https://sites.google.com/view/chatgpt-buy/gpt4-chongzhijiaocheng)绑定AppID(或者苹果官网购买苹果礼品卡充值)3、充值App Store余额4、订阅ChatGPT Plus
+1、获得一个[美区AppleID](https://appidsign.com/buy/1)；2、使用[美区信用卡](https://sites.google.com/view/chatgpt-buy/gpt4-chongzhijiaocheng)绑定AppID(或者苹果官网购买苹果礼品卡充值)3、充值App Store余额4、订阅ChatGPT Plus
 
 一、美区Apple ID注册
 
@@ -51,7 +51,7 @@ ChatGPT Plus订阅开通条件
 
 某些虚拟卡也可付款订阅，但有封号风险。
 
-所以，这种方式开通ChatGPT Plus的前提条件是有一张国外的信用卡，或者有一张[国外电子信用卡](https://sites.google.com/view/chatgpt-buy/gpt4-chongzhijiaocheng)。
+所以，这种方式开通ChatGPT Plus的前提条件是有一张国外的信用卡，或者有一张[国外信用卡](https://sites.google.com/view/chatgpt-buy/gpt4-chongzhijiaocheng)。
 
 在去年6月份左右，OpenAI在iOS的appstore里上架了手机端的ChatGPT软件，那么所以现在升级ChatGPT Plus又多了一种方法：通过ios的APPstore内购，来订阅GPT4.0，即给APPID账户充值余额，再由ChatGPT iOS客户端完成ChatGPT Plus充值，这样开通的GPT4账号，更加稳定。
 
