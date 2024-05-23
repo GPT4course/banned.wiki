@@ -5,7 +5,7 @@
 
 (安卓手机的谷歌商店同理)
 
-ChatGPT大约在2023年6月的时候，在appstore上架了iOS客户端，需要登录[美区App Store](https://appidsign.com/buy/1)来下载。
+ChatGPT大约在2023年6月的时候，OpenAI在AppStore中，上架了ChatGPT软件，登录[美区App Store](https://appidsign.com/buy/1)即可直接下载。
 
 在ChatGPT iOS手机端里，我们可以订阅ChatGPT Plus，开通后，这个Plus权益是通用的，我们既可以在APP端使用GPT-4，也可以在网页端使用GPT-4。
 
