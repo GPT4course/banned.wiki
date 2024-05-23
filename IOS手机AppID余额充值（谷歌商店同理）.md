@@ -1,7 +1,7 @@
 
 ![image](https://github.com/GPT4course/banned/assets/168304379/aa785067-eec3-4e12-bff7-5b643b6abe0d)
 
- **苹果手机商店AppID余额充值(可支付/下载/订阅-AppStore中的任意APP)**
+ **苹果手机商店AppID余额充值(可支付/下载/订阅-AppStore中的任意软件APP)**
 
 (安卓手机的谷歌商店同理)
 
