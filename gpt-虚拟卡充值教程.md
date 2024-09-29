@@ -1,8 +1,8 @@
-之前介绍了[Dupay](https://github.com/GPT4course/banned/wiki/ChatGPT%E5%9B%BD%E5%86%85%E5%85%85%E5%80%BC%E6%94%BB%E7%95%A5)虚拟卡的使用，大家反馈，加密货币充值太麻烦
+推荐一个海外网络信用卡[Dupay](https://github.com/GPT4course/banned/wiki/ChatGPT%E5%9B%BD%E5%86%85%E5%85%85%E5%80%BC%E6%94%BB%E7%95%A5)
 
-这里推荐一下[FORMpay](https://bit.ly/FOMEpay)的虚拟卡---支持支付宝(alipay)付款
+用途很多，建议入手一个，长期使用
 
-本文介绍使用虚拟卡，五步完成ChatGPT PLUS订阅购买：
+本文介绍使用虚拟卡，完成ChatGPT PLUS订阅购买：
 
 1、chatGPT注册教程：
 
@@ -10,11 +10,11 @@
 
 2、申请虚拟信用卡（用途很多)，这里用FORMpay演示
 
-OpenAi 官方订阅，必须要用美国身份的银行卡付款。使用FORMpay平台(简单易用，支持支付宝)，可快速获取美区信用卡
+OpenAi 官方订阅，必须要用美国身份的银行卡付款。使用Dupay平台(简单易用，支持支付宝)，可快速获取美区信用卡
 
-FORMpay注册链接（推荐码FE8A40，享首充优惠）:https://gpt.fomepay.com/#/pages/login/index?d=FE8A40
+Dupay注册链接（推荐码FE8A40，享首充优惠）:https://dupay.one/web-app/register-h5?invitCode=620663&lang=zh-cn
 
-3、FORMpay申请一张虚拟卡，激活并存入余额。
+3、Dupay申请一张虚拟卡，激活并存入余额。
 
 首次申请开卡-需支付$10开卡费，开卡成功后即可使用。
 
