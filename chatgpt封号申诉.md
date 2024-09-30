@@ -12,4 +12,4 @@ Oops! You do not have an account because it has been deleted or deactivated. If 
 
 如果是他人代注册或代充值，联系卖家售后即可。
 
-[ChatGPT 稳定账号](https://appidsign.com/buy/2)
+[ChatGPT 稳定账号](https://appidsign.com/buy/3)
