@@ -30,19 +30,16 @@ GPT4.0 PLUS获取方法
 [ChatGPT注册教程](https://github.com/GPT4course/banned/wiki/%E4%B8%AD%E5%9B%BD%E5%A6%82%E4%BD%95%E6%B3%A8%E5%86%8Cchatgpt%EF%BC%8Cchatgpt%E6%B3%A8%E5%86%8C%E9%82%AE%E7%AE%B1%E4%B8%8D%E6%94%AF%E6%8C%81%E9%97%AE%E9%A2%98%E8%A7%A3%E5%86%B3
 )
 
-2、申请海外信用卡（必备、用途很多)比如Dupay、THpay等等。
+2、申请海外信用卡（必备、用途很多)比如Dupay等。
 
 注意：部分美IP不可访问Dupay，关闭代理、或者更换其他地区节点
 
 有了chatgpt账号，就已经可以登录使用了。
 
-要充值开通OpenAi 官方订阅，必须要用海外身份的银行卡付款，推荐选择[Dupay](https://dupay.one/web-app/register-h5?invitCode=620663&lang=zh-cn)、[THpay](https://www.thpay.org/?channelCode=9939315)(都是知名平台，安全易用)，认证即可使用(可用86手机号码或邮箱)
+要充值开通OpenAi 官方订阅，必须要用海外身份的银行卡付款，推荐选择[Dupay](https://dupay.one/web-app/register-h5?invitCode=620663&lang=zh-cn))(知名平台，安全易用)，认证即可使用(可用86手机号码或邮箱)
 
 [Dupay](https://dupay.one/web-app/register-h5?invitCode=620663&lang=zh-cn)注册链接（推荐码620663，享首充优惠）:
 https://dupay.one/web-app/register-h5?invitCode=620663&lang=zh-cn
-
-[THpay](https://www.thpay.org/?channelCode=9939315)注册链接（推荐码9939315，享首充优惠）:
-https://www.thpay.org/?channelCode=9939315
 
 下面用Dupay来作演示
 
@@ -56,7 +53,7 @@ Dupay的MasterCard信用卡(部分美IP不可访问)：[https://drive.google.com
 
 4、交易所购买 USDT 并充值
 
-因Dupay平台不能直接RMB充值, 需要用加密货币USDT付款(或使用[FORMpay](https://gpt.fomepay.com/#/pages/login/index?d=FE8A40)平台-支持支付宝付款)，所以需要先去注册一个交易所账户
+因Dupay平台不能直接RMB充值, 需要用加密货币USDT付款，所以需要先去注册一个交易所账户
 
 交易所账户，可以用来：购买、出售、兑换、存储，所有加密货币 。
 
